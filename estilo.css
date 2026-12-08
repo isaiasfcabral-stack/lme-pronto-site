@@ -1,0 +1,8 @@
+:root { --fundo: #f6f7f9; --texto: #1c1e21; --t2: #5b6168; --acento: #1a66d2; --cartao: #fff; }
+@media (prefers-color-scheme: dark) { :root { --fundo: #111316; --texto: #eef0f3; --t2: #a3a9b1; --acento: #6aa5ff; --cartao: #1b1e22; } }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 28px; margin: 0 0 4px; } h2 { font-size: 19px; margin: 28px 0 8px; }
+.sub { color: var(--t2); margin: 0 0 24px; } a { color: var(--acento); }
+.cartao { background: var(--cartao); border-radius: 14px; padding: 16px 18px; margin: 12px 0; }
+footer { color: var(--t2); font-size: 14px; margin-top: 40px; }
